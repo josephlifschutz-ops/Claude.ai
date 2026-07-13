@@ -24,7 +24,9 @@ TradingView Desktop must be running with Chrome DevTools Protocol enabled on por
 - macOS: `~/tradingview-mcp/scripts/launch_tv_debug_mac.sh`
 - Windows: `tradingview-mcp\scripts\launch_tv_debug.bat`
 - Linux: `~/tradingview-mcp/scripts/launch_tv_debug_linux.sh`
-- Or manually: `/path/to/TradingView --remote-debugging-port=9222`
+- Or manually:
+  - macOS: `/Applications/TradingView.app/Contents/MacOS/TradingView --remote-debugging-port=9222`
+  - Other platforms: `/path/to/TradingView --remote-debugging-port=9222`
 
 ## Verify
 
