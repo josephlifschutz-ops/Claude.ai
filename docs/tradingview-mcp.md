@@ -13,9 +13,9 @@ npm install
 
 ## Config
 
-`.mcp.json` at the project root registers the `tradingview` MCP server, pointing at
-`~/tradingview-mcp/src/server.js`. If you cloned the server to a different location,
-update the `args` path in `.mcp.json` to match.
+`.mcp.json` at the project root registers the `tradingview` MCP server. Replace
+`<INSTALL_PATH>` in its `args` with the absolute path to your tradingview-mcp
+clone (e.g. `~/tradingview-mcp`).
 
 ## Launch TradingView with debug mode
 
