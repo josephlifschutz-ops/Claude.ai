@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tradingview": {
+      "command": "node",
+      "args": ["<INSTALL_PATH>/src/server.js"]
+    }
+  }
+}
